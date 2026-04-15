@@ -1,0 +1,8 @@
+# =============================================================================
+# Tâche Cron
+# Collecter les données de ventes toutes les 3 minutes
+# =============================================================================
+# */3 * * * * /bin/bash /home/ubuntu/bashlinux/exam_GANDO/exam_bash/scripts/collect.sh
+
+# Exécution du pipeline complet (collecte, préproc, train) toutes les minutes
+* * * * * cd /home/ubuntu/bashlinux/exam_GANDO/exam_bash && /usr/bin/make bash
